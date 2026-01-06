@@ -6,7 +6,7 @@ export default function Courses() {
   const [title, setTitle] = useState("");
 
   const loadCourses = async () => {
-    const courses = await getCourses();
+    const courses:any = await getCourses();
     setCourses(courses.data);
   };
 

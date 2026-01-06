@@ -7,7 +7,7 @@ const Login = ({ setToken }: any) => {
     const [password,setPassword] = useState("");
 
     const submit = async () =>{
-          const res = await login({email,password})
+          const res:any = await login({email,password})
           setToken(res.data.data.session.access_token);
           localStorage.setItem("accessToken", res.data.data.session.access_token);
           navigate("/courses");
