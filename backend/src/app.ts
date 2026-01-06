@@ -1,7 +1,7 @@
 const express = require("express");
 const cors = require("cors");
-import authRoutes from "./src/routes/auth.route";
-import courseRoutes from "./src/routes/courses.route";
+import authRoutes from "./routes/auth.route";
+import courseRoutes from "./routes/courses.route";
 const app = express();
 
 app.use(cors());
