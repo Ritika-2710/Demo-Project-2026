@@ -27,7 +27,7 @@ console.log(courses,"----------cousres")
       <button onClick={addCourse}>Add</button>
 
       <ul>
-        {courses.length >0 && courses?.map(c => (
+        {courses.length >0 && courses?.map((c:any) => (
           <li key={c.id}>{c.title}</li>
         ))}
       </ul>
